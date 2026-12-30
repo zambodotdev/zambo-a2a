@@ -1,0 +1,28 @@
+export {
+  DEFAULT_ENDPOINT,
+  PROOF_URL_BASE,
+  PROVENANCE,
+  RECEIPT_META_KEY,
+  ZamboJournalClient,
+  ZamboReceiptError,
+  buildJournalArguments,
+  resolveOptions,
+  type JournalEntry,
+  type ReceiptRef,
+  type ResolvedOptions,
+  type ZamboOptions,
+} from "./client.js";
+export {
+  META_PROOF_URL,
+  META_PROVENANCE,
+  META_RECEIPT_ID,
+  stampTask,
+  withZamboReceipts,
+  type A2aAgentExecutor,
+  type A2aArtifact,
+  type A2aEventBus,
+  type A2aRequestContext,
+  type A2aTask,
+  type A2aTaskStatus,
+  type ZamboA2aOptions,
+} from "./a2a.js";
